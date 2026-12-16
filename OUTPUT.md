@@ -2,53 +2,75 @@
 
 ## Successfully Tested Modules
 
-✔ Login Module
+✔ User Login
 
-✔ Event Search Module
+✔ Event Search
 
-✔ Event Details Module
+✔ Event Details
 
-✔ Participant Registration Module
+✔ Participant Registration
 
-✔ Registration Confirmation Module
+✔ Registration Confirmation
 
-✔ Registration History Module
+✔ Registration History
 
-✔ Registration Cancellation Module
+✔ Event Cancellation
 
-## Test Execution
+---
 
-- Automation Tool : Selenium WebDriver
-- Language : Java
-- Framework : TestNG
-- Build Tool : Maven
+## Test Execution Environment
 
-## Expected Output
+| Tool | Version |
+|------|----------|
+| Java | JDK 8+ |
+| Selenium | WebDriver |
+| TestNG | Latest |
+| Maven | Latest |
 
-- User login validated successfully.
-- Events displayed correctly.
-- Registration completed successfully.
-- Confirmation page displayed.
-- Registration history updated.
-- Cancellation processed successfully.
-- Test execution reports generated.
+---
+
+## Output
+
+The automation test suite performs the following validations:
+
+- Successful login verification.
+- Event search functionality validation.
+- Event details verification.
+- Participant registration process validation.
+- Registration confirmation verification.
+- Registration history validation.
+- Event cancellation verification.
+
+---
+
+## Reports
+
+The project generates:
+
+- TestNG Report
+- Console Output
+- Screenshot on Test Failure
+
+---
 
 ## Screenshots
 
-Store all execution screenshots inside the `screenshots` folder.
+Store all execution screenshots inside the **screenshots/** folder.
 
 Example:
 
 ```
 screenshots/
 ├── Login.png
-├── SearchEvent.png
+├── Search.png
 ├── Registration.png
 ├── Confirmation.png
 ├── History.png
 └── Cancellation.png
 ```
 
-## Result
+---
 
-The Online Event Registration Testing System successfully automates the testing of the event registration website and validates all major functionalities using Selenium WebDriver and TestNG.
+## Final Result
+
+The Online Event Registration Testing System successfully automates the testing process of an online event registration application using Selenium WebDriver and TestNG. The project validates all major functionalities and produces accurate automation test results.
