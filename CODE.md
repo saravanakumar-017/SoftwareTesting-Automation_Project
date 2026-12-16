@@ -1,48 +1,72 @@
-# Source Code
+# Source Code Documentation
 
-This folder contains the complete source code for the Online Event Registration Testing System.
+## Overview
 
-## Source Code Structure
+This repository contains the complete source code for the **Online Event Registration Testing System** developed using Java, Selenium WebDriver, TestNG, and Maven.
+
+---
+
+## Source Code Organization
 
 ```
 src/
 │
 ├── main/
-│   ├── java/
-│   │   ├── pages/
-│   │   └── utils/
+│   └── java/
+│       ├── pages/
+│       └── utils/
 │
 └── test/
     └── java/
         └── tests/
 ```
 
-## Main Components
+---
 
-### Pages
-- LoginPage
-- EventSearchPage
-- EventDetailsPage
-- ParticipantRegistrationPage
-- RegistrationConfirmationPage
-- RegistrationHistoryPage
-- CancellationPage
+## Page Classes
 
-### Utilities
-- ExcelUtil
-- ScreenshotUtil
-- TestDelay
+The **pages** package implements the Page Object Model (POM).
 
-### Test Classes
-- LoginTest
-- EventSearchTest
-- EventDetailsAndSelectionTest
-- RegistrationTest
-- RegistrationHistoryAndCancellationTest
+- LoginPage.java
+- EventSearchPage.java
+- EventDetailsPage.java
+- ParticipantRegistrationPage.java
+- RegistrationConfirmationPage.java
+- RegistrationHistoryPage.java
+- CancellationPage.java
 
-### Configuration Files
+---
+
+## Utility Classes
+
+The **utils** package contains reusable helper classes.
+
+- ExcelUtil.java
+- ScreenshotUtil.java
+- TestDelay.java
+
+---
+
+## Test Classes
+
+The **tests** package contains automation test scripts.
+
+- BaseTest.java
+- LoginTest.java
+- EventSearchTest.java
+- EventDetailsAndSelectionTest.java
+- RegistrationTest.java
+- RegistrationHistoryAndCancellationTest.java
+
+---
+
+## Configuration Files
 
 - pom.xml
 - testng.xml
 
-The project follows the Page Object Model (POM) design pattern for better code reusability and maintainability.
+---
+
+## Design Pattern
+
+The project follows the **Page Object Model (POM)** design pattern to improve code maintainability, reusability, and readability.
